@@ -1,10 +1,37 @@
-### CEO CertiDevs.com
+<a href="https://certidevs.com/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre"><img src="assets/certidevs.png" alt="CertiDevs: cursos y formación en IA para ti y para tu empresa" width="100%"></a>
 
-* Formación tecnológica
-* Frontend
-* Backend
-* Testing
-* Bases de datos
-* Ciencia de datos y Big Data
-* Inteligencia Artificial: ML, DL, Generative AI
-* Cursos de programación en app.certidevs.com
+## Hola, soy Alan Sastre
+
+Fundador y CEO de **[CertiDevs](https://certidevs.com/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)**. Creamos cursos online de IA generativa, desarrollo de software y datos, formamos en directo a equipos de empresa e implantamos IA y software a medida.
+
+## Para ti: cursos e itinerarios
+
+Un curso cuesta **19 €** y un itinerario completo, **147 €** (IVA incluido). Los compras una vez y son tuyos de por vida, con retos prácticos corregidos, certificado verificable y actualizaciones. Muchos cursos tienen la introducción gratis.
+
+| Quiero… | Cursos | Itinerario completo |
+| :-- | :-- | :-- |
+| Programar con agentes de IA | [Claude Code](https://certidevs.com/cursos/claude-code/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [OpenAI Codex](https://certidevs.com/cursos/openai-codex/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [GitHub Copilot](https://certidevs.com/cursos/github-copilot/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [MCP](https://certidevs.com/cursos/mcp/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) | **[IA para programar](https://certidevs.com/itinerarios/ia-developers/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)** |
+| Crear aplicaciones con IA | [OpenAI con Python](https://certidevs.com/cursos/openai/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [RAG](https://certidevs.com/cursos/rag/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [LangGraph](https://certidevs.com/cursos/langgraph/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [Ollama](https://certidevs.com/cursos/ollama/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) | **[AI Engineering](https://certidevs.com/itinerarios/ai-engineering/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)** |
+| Usar la IA en mi trabajo | [ChatGPT](https://certidevs.com/cursos/chatgpt/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [Claude](https://certidevs.com/cursos/claude/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [Gemini](https://certidevs.com/cursos/gemini-workspace/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [Microsoft Copilot](https://certidevs.com/cursos/copilot/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) | **[IA para Profesionales](https://certidevs.com/itinerarios/ia-profesionales/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)** |
+| Desarrollar backend con Java | [Java](https://certidevs.com/cursos/java/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [Spring Boot](https://certidevs.com/cursos/spring-boot/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [Spring Security](https://certidevs.com/cursos/spring-security/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [Hibernate](https://certidevs.com/cursos/hibernate/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) | **[Backend Java](https://certidevs.com/itinerarios/backend-java/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)** |
+| Analizar datos y entrenar modelos | [Python](https://certidevs.com/cursos/python/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [pandas](https://certidevs.com/cursos/pandas/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [scikit-learn](https://certidevs.com/cursos/scikit-learn/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [PyTorch](https://certidevs.com/cursos/pytorch/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) | **[IA para Ciencia de Datos](https://certidevs.com/itinerarios/ia-ciencia-datos/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)** |
+
+**[Ver todos los cursos](https://certidevs.com/particulares/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre#cursos)** · **[Ver todos los itinerarios](https://certidevs.com/particulares/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre#itinerarios)** · [Abrir todo el catálogo con Plus, desde 19 € por 30 días](https://certidevs.com/particulares/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre#plus)
+
+## Para empresas y centros de formación
+
+- **[Cursos para empresas](https://certidevs.com/cursos-para-empresas/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)**: un curso, un itinerario o todo el catálogo para tu equipo, con la marca de tu empresa, seguimiento de cada persona e informes en Excel. Desde 15 € + IVA por persona y año.
+- **[Formación en IA en directo](https://certidevs.com/formacion-ia/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)**: la imparto yo por Teams, Zoom o Meet a [equipos técnicos](https://certidevs.com/formacion-ia/programacion/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) y [no técnicos](https://certidevs.com/formacion-ia/profesionales/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) de hasta 25 personas. Taller de 2 horas, 300 € + IVA; programa a medida de 8 a 10 horas, 2.880 € + IVA.
+- **[Implantación de IA y software a medida](https://certidevs.com/implantacion-ia/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)**: agentes que atienden a tus clientes, procesos automatizados, webs y aplicaciones. Estudio desde 470 € + IVA e implantación con presupuesto cerrado.
+- **[Campus LMS y contenidos](https://certidevs.com/catalogo-marca-blanca/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)** para universidades, centros de FP y academias: nuestro catálogo en tu Moodle o tu LMS, o en CertiDevs Campus con tu marca. De 1,50 € a 0,30 € + IVA por alumno activo al mes, con piloto gratuito.
+
+**[Pedir propuesta](https://certidevs.com/contacto/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)** · **[Reservar una llamada](https://certidevs.com/llamada/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre)**
+
+## Gratis y en abierto
+
+- **Código:** [cursos de CertiDevs](https://github.com/certidevs), [agentes de IA](https://github.com/alansastre/genai-agentes), [fundamentos de IA generativa](https://github.com/alansastre/genai-fundamentos) y [Clean Code en Java](https://github.com/alansastre/java-clean-code).
+- **Guías:** [instalar Claude Code](https://certidevs.com/blog/instalar-claude-code/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre), [Claude Code o Codex](https://certidevs.com/blog/claude-code-vs-codex/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre), [CLAUDE.md, skills, subagentes, hooks y MCP](https://certidevs.com/blog/claude-md-skills-subagentes-hooks-mcp/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) y [más en el blog](https://certidevs.com/blog/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre).
+
+---
+
+[certidevs.com](https://certidevs.com/?utm_source=github&utm_medium=referral&utm_campaign=perfil-alansastre) · [LinkedIn](https://www.linkedin.com/in/alansastre/) · [YouTube](https://www.youtube.com/@certidevs) · [contacto@certidevs.com](mailto:contacto@certidevs.com)
